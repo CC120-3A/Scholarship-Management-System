@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('kalinga.jpg'); /* 👉 Replace with your background image */
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      background: rgba(185, 174, 174, 0.1); /* transparent box */
+      border-radius: 10px;
+      padding: 40px;
+      max-width: 400px;
+      margin: 100px auto;
+      color: rgb(21, 19, 19);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0 20px 0;
+      border: none;
+      border-radius: 5px;
+      background-color: rgba(7, 4, 4, 0.8);
+      font-size: 16px;
+      color: #e6dfdf;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007BFF;
+      color: rgb(57, 50, 50);
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+
+    a {
+      color: #71eff6;
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Register</h2>
+    <form action="register.php" method="POST">
+     <label>Last Name:</label><br>
+<input type="text" name="last_name" required oninput="capitalizeFirstLetter(this)"><br>
+
+<label>First Name:</label><br>
+<input type="text" name="first_name" required oninput="capitalizeFirstLetter(this)"><br>
+
+
+      <label>Email:</label><br>
+      <input type="email" name="email" required><br>
+
+      <label>Password:</label><br>
+      <input type="password" name="password" required><br>
+
+      <input type="submit" value="Register">
+    </form>
+    <a href="login.html">Already have an account? Login</a>
+  </div>
+
+  <script>
+function capitalizeFirstLetter(input) {
+  let words = input.value.toLowerCase().split(' ');
+  for (let i = 0; i < words.length; i++) {
+    if (words[i]) {
+      words[i] = words[i][0].toUpperCase() + words[i].substr(1);
+    }
+  }
+  input.value = words.join(' ');
+}
+</script>
+
+
+</body>
+</html>

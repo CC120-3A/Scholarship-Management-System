@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('kalinga.jpg'); /* 👉 Use same background image */
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1); /* transparent box */
+      border-radius: 10px;
+      padding: 40px;
+      max-width: 400px;
+      margin: 100px auto;
+      color: rgb(28, 27, 27);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px rgba(246, 245, 245, 0.299);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0 20px 0;
+      border: none;
+      border-radius: 5px;
+      background-color: rgba(67, 60, 60, 0.8);
+      font-size: 16px;
+      color: #ece2e2;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007BFF;
+      color: rgb(23, 20, 20);
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+
+    a {
+      color: #00e6ff;
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Login</h2>
+    <form action="login.php" method="POST">
+      <label>Email:</label><br>
+      <input type="email" name="email" required><br>
+
+      <label>Password:</label><br>
+      <input type="password" name="password" required><br>
+
+      <input type="submit" value="Login">
+    </form>
+    <a href="register.html">Don't have an account? Register</a>
+  </div>
+
+</body>
+</html>
